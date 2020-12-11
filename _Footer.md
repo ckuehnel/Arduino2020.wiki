@@ -1,0 +1,1 @@
+-- Aus dem Rheinwerk-Verlag: [ Arduino - das umfassende Handbuch ISBN 978-3-8362-7345-9](https://www.rheinwerk-verlag.de/arduino-das-umfassende-handbuch/) -- 
